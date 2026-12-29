@@ -6,7 +6,13 @@ When they say "make my mixtape" (or anything like it), follow the steps below.
 
 ## Steps
 
-**1. Set up.** Run `node -v`. It needs 22.19 or newer. If it's missing or too old, ask before installing it (from https://nodejs.org, or `brew install node` / `winget install OpenJS.NodeJS.LTS`). Then run `npm install`.
+**1. Set up.** You need to be running on the person's own computer, in this folder. If you're in a cloud session or a browser chat, their songs aren't here and the preview and sign-in won't reach them. Tell them to open the folder in the Claude desktop app instead: **Code** tab, **Local**, **Open folder…**
+
+Run `node -v`. It needs 22.19 or newer. Many people won't have it, and that's fine:
+- Tell them the kit needs Node.js, a free tool that builds the tape. Ask them to download the LTS installer from https://nodejs.org, run it with the default choices, and say when it's done. If they already have Homebrew or winget, offer to install it for them (`brew install node` or `winget install OpenJS.NodeJS.LTS`).
+- Check `node -v` again. If it still isn't found, they need to quit and reopen the Claude app so it notices the install, then open this folder and say "make my mixtape" again.
+
+Then run `npm install`. On Windows, if PowerShell says running scripts is disabled, use `npm.cmd` in place of `npm` everywhere.
 
 **2. Read the songs.** If `Songs/` is empty, ask them to put their songs there and wait. Then run `npm run songs`. It reads each file's title, artist and year, writes `mixtape.json`, and lists anything missing.
 

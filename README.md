@@ -8,13 +8,23 @@ It has two sides, and you flip the tape in the middle. You can stick a handwritt
 
 ## Make one
 
-You need [Claude Code](https://claude.com/claude-code) (the desktop app or the terminal version) and a free [Cloudflare](https://dash.cloudflare.com/sign-up) account. You can make the account along the way.
+You need:
+- a Mac or Windows computer with the [Claude desktop app](https://code.claude.com/docs/en/desktop-quickstart) and a paid Claude plan
+- a free [Cloudflare](https://dash.cloudflare.com/sign-up) account, which you can make along the way
+
+**Use the desktop app, not Claude in your browser.** Claude has to work with the folder on your computer. Uploading the files to a chat on claude.ai won't work.
 
 1. **Download this project.** Click the green **Code** button above, choose **Download ZIP**, and unzip it.
 2. **Put your songs in the `Songs` folder.** MP3, M4A, WAV and FLAC all work.
-3. **Open the folder in Claude Code and say "make my mixtape."** Claude reads the songs, suggests the order for each side, and asks who the tape is for, who it's from, and whether you want notes or stickers.
-4. **Check the preview** on your computer and ask for changes.
-5. **Say "publish it."** A browser window opens. Sign in to Cloudflare and click **Allow**. Claude gives you the link to send.
+3. **Open the folder in the Claude app.**
+   - Click the **Code** tab at the top of the sidebar.
+   - By the message box, set where Claude runs to **Local**.
+   - Click the folder button next to it, choose **Open folder…**, and pick the unzipped folder (the one with `Songs` inside).
+4. **Type "make my mixtape."** Claude reads the songs, suggests the order for each side, and asks who the tape is for, who it's from, and whether you want notes or stickers. The first time, it may ask you to install Node.js, a free tool that builds the tape.
+5. **Check the preview** on your computer and ask for changes.
+6. **Say "publish it."** A browser window opens. Sign in to Cloudflare and click **Allow**. Claude gives you the link to send.
+
+If you already use Claude Code in a terminal, run `claude` in the folder and start at step 4.
 
 To change something later, ask Claude: "swap song 3 and publish again." The link stays the same.
 
