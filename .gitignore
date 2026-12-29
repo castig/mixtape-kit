@@ -1,0 +1,12 @@
+# Your music, notes, pictures and private link stay on your computer.
+/Songs/*
+!/Songs/.gitkeep
+/Stickers/*
+!/Stickers/.gitkeep
+/mixtape.json
+/notes.txt
+/build/
+
+node_modules/
+.wrangler/
+.DS_Store
