@@ -11,7 +11,7 @@ Make someone a mixtape. Drop songs in a folder, tell Claude who it's for, and ge
 
 It has two sides, and you flip the tape in the middle. You can stick a handwritten note and a picture on each song. It keeps playing with the phone locked, works offline after the first listen, and can be added to the Home Screen like an app.
 
-## Make one
+## How to make one
 
 You need:
 - a Mac or Windows computer with the [Claude desktop app](https://code.claude.com/docs/en/desktop-quickstart) and a paid Claude plan
