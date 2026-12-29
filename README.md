@@ -5,7 +5,7 @@ Make someone a mixtape. Drop songs in a folder, tell Claude who it's for, and ge
 ![The cassette in its case, playing side A with a note, and the track list](docs/screenshot.jpg)
 
 <p align="center">
-  <img src="docs/iphone-home.png" width="300" alt="An iPhone Home Screen with the mixtape saved as an app called For Emma"><br>
+  <img src="docs/iphone-home.png" width="300" alt="An iPhone Home Screen with the mixtape saved as an app called For Emily"><br>
   <em>It sits on their iPhone like any other app. <a href="#put-it-on-your-iphone">Here's how.</a></em>
 </p>
 
