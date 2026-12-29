@@ -21,6 +21,7 @@ You need:
 
 1. **Download this project.** Click the green **Code** button above, choose **Download ZIP**, and unzip it.
 2. **Put your songs in the `Songs` folder.** MP3, M4A, WAV and FLAC all work.
+   - **Need MP3s?** Try the [SpotSaver Spotify playlist downloader](https://spotsaver.net/en/spotify-playlist-downloader/). It's a separate site, not part of this project. Only download music you have the right to.
 3. **Open the folder in the Claude app.**
    - Click the **Code** tab at the top of the sidebar.
    - By the message box, set where Claude runs to **Local**.
