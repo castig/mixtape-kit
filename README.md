@@ -4,6 +4,11 @@ Make someone a mixtape. Drop songs in a folder, tell Claude who it's for, and ge
 
 ![The cassette in its case, playing side A with a note, and the track list](docs/screenshot.jpg)
 
+<p align="center">
+  <img src="docs/iphone-home.png" width="300" alt="An iPhone Home Screen with the mixtape saved as an app called For Emma"><br>
+  <em>It sits on their iPhone like any other app. <a href="#put-it-on-your-iphone">Here's how.</a></em>
+</p>
+
 It has two sides, and you flip the tape in the middle. You can stick a handwritten note and a picture on each song. It keeps playing with the phone locked, works offline after the first listen, and can be added to the Home Screen like an app.
 
 ## Make one
@@ -28,13 +33,27 @@ If you already use Claude Code in a terminal, run `claude` in the folder and sta
 
 To change something later, ask Claude: "swap song 3 and publish again." The link stays the same.
 
+## Put it on your iPhone
+
+No App Store needed. Send these steps along with your link. It takes about 20 seconds.
+
+![Four steps: in Safari tap the three dots, tap Share, tap Add to Home Screen, then tap Add](docs/add-to-iphone.jpg)
+
+1. Open the link in **Safari**. If it opened inside a messaging or social app, copy the link and paste it into Safari.
+2. Tap **•••** next to the address bar, then **Share**. If you see the Share button (a square with an arrow pointing up) in the toolbar, tap that.
+3. Scroll down and tap **Add to Home Screen**. Not there? Tap **Edit Actions** at the bottom and add it.
+4. Leave **Open as Web App** on and tap **Add**.
+
+Now open it from the new icon. It runs full screen, like an app.
+
+<sub>The pictures are drawings, so your iPhone may look a little different depending on its iOS version and Safari settings.</sub>
+
 ## Good to know
 
 - **The link is private, but not locked.** It has a long random part nobody can guess, and search engines are told to stay away. Anyone you send it to can open it and pass it on.
 - **It's free.** Cloudflare's free plan is far more than one tape needs.
 - **Songs, notes and pictures are never committed to git.** They're only uploaded to your own Cloudflare account when you publish.
 - **Use music you have the right to share,** and keep it a personal gift. Songs from streaming apps are usually copy-protected and won't work.
-- **On iPhone,** open the link in Safari, then Share, then **Add to Home Screen**.
 
 ## Without Claude
 
